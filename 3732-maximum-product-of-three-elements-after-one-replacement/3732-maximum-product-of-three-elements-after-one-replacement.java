@@ -9,6 +9,8 @@ class Solution {
 
             long val = Math.abs((long) nums[i]);
 
+
+
             if (val >= max1) {
                 max2 = max1;
                 max1 = val;
