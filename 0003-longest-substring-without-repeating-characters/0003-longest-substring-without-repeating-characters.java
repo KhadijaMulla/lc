@@ -10,7 +10,7 @@ class Solution {
             }
             set.add(s.charAt(i));
 
-             count = Math.max(count, i - left + 1);
+            count=Math.max(count,i-left+1);
         }
         return count;
     }
