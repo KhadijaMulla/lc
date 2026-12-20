@@ -1,4 +1,3 @@
-
 class Solution {
     ListNode head = null;
     ListNode tail = null;
