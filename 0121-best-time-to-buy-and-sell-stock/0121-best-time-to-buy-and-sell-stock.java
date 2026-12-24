@@ -6,11 +6,11 @@ class Solution {
             if(prices[i]<min){
                 min=prices[i];
             }
-
             if(prices[i]-min>profit){
                 profit=prices[i]-min;
             }
         }
+
         return profit;
     }
 }
